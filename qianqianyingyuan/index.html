@@ -1,0 +1,1052 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>芊芊影院_私人影咖观影体验_点播片库会员套餐</title>
+<meta name="description" content="芊芊影院，专注私人影咖与点播观影空间，提供点播片库、主题包间、会员套餐与观影预约服务，覆盖全城影迷的休闲夜生活。">
+<meta name="keywords" content="芊芊影院,私人影咖,点播片库,观影体验,会员套餐,主题包间">
+<meta property="og:title" content="芊芊影院_私人影咖观影体验_点播片库会员套餐">
+<meta property="og:description" content="芊芊影院，专注私人影咖与点播观影空间，提供点播片库、主题包间、会员套餐与观影预约服务。">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%231C1B3A'/%3E%3Ccircle cx='50' cy='50' r='26' fill='none' stroke='%23E4B363' stroke-width='8'/%3E%3Ccircle cx='50' cy='50' r='8' fill='%23E4B363'/%3E%3C/svg%3E">
+<style>
+  :root{
+    --ink:#1C1B3A;
+    --ink-2:#2A2950;
+    --ink-3:#3A396B;
+    --gold:#E4B363;
+    --gold-deep:#C8923A;
+    --coral:#E2645A;
+    --teal:#3E8E9A;
+    --paper:#F4F3FA;
+    --paper-2:#E8E6F4;
+    --muted:#6E6C8E;
+    --line:#D6D3E8;
+    --white:#FFFFFF;
+    --radius:16px;
+    --shadow:0 10px 30px rgba(28,27,58,.12);
+    --shadow-lg:0 20px 50px rgba(28,27,58,.22);
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Source Han Sans SC",system-ui,-apple-system,sans-serif;
+    color:var(--ink);
+    background:var(--paper);
+    line-height:1.75;
+    font-size:1rem;
+  }
+  img{max-width:100%;height:auto;display:block;}
+  a{color:inherit;text-decoration:none;}
+  h1,h2,h3,h4{line-height:1.3;margin:0 0 .6em;}
+  p{margin:0 0 1em;}
+  ul{margin:0;padding:0;list-style:none;}
+  .wrap{width:min(1180px,92vw);margin-inline:auto;}
+  .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0;}
+
+  /* ---------- 顶部提示条 ---------- */
+  .topbar{
+    background:linear-gradient(90deg,var(--ink),var(--ink-3));
+    color:#E9E7F7;
+    font-size:.82rem;
+    letter-spacing:.02em;
+  }
+  .topbar .wrap{display:flex;flex-wrap:wrap;gap:.4rem 1.4rem;justify-content:space-between;align-items:center;padding:.55rem 0;}
+  .topbar strong{color:var(--gold);font-weight:600;}
+
+  /* ---------- 导航 ---------- */
+  header.site{position:sticky;top:0;z-index:60;background:rgba(244,243,250,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);}
+  .navbar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+  .logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.22rem;letter-spacing:.06em;color:var(--ink);}
+  .logo .mark{
+    width:2.35rem;height:2.35rem;border-radius:50%;
+    background:radial-gradient(circle at 35% 30%,var(--gold),var(--gold-deep));
+    display:grid;place-items:center;color:var(--ink);font-size:.9rem;font-weight:900;
+    box-shadow:0 4px 14px rgba(228,179,99,.5);
+  }
+  .nav-links{display:flex;align-items:center;gap:.25rem;}
+  .nav-links a{
+    padding:.5rem .78rem;border-radius:999px;font-size:.94rem;color:var(--ink-2);
+    transition:background .2s,color .2s;
+  }
+  .nav-links a:hover,.nav-links a:focus-visible{background:var(--ink);color:var(--gold);outline:none;}
+  .nav-links a.active{background:var(--gold);color:var(--ink);font-weight:700;}
+  .nav-cta{
+    display:inline-flex;align-items:center;gap:.4rem;background:var(--ink);color:var(--gold);
+    padding:.55rem 1.05rem;border-radius:999px;font-size:.9rem;font-weight:700;border:1px solid var(--ink);
+    cursor:pointer;transition:transform .2s,box-shadow .2s;margin-left:.5rem;
+  }
+  .nav-cta:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(28,27,58,.3);}
+  .burger{display:none;background:none;border:1px solid var(--line);border-radius:10px;padding:.45rem .6rem;cursor:pointer;}
+  .burger span{display:block;width:20px;height:2px;background:var(--ink);margin:4px 0;transition:.25s;}
+  .burger.open span:nth-child(1){transform:translateY(6px) rotate(45deg);}
+  .burger.open span:nth-child(2){opacity:0;}
+  .burger.open span:nth-child(3){transform:translateY(-6px) rotate(-45deg);}
+
+  /* ---------- Hero ---------- */
+  .hero{
+    position:relative;color:#F2F1FB;overflow:hidden;
+    background:
+      radial-gradient(900px 500px at 12% 10%,rgba(228,179,99,.30),transparent 62%),
+      radial-gradient(700px 460px at 88% 82%,rgba(62,142,154,.36),transparent 60%),
+      linear-gradient(160deg,#1C1B3A 0%,#262550 55%,#332F63 100%);
+  }
+  .hero::after{
+    content:"";position:absolute;inset:0;
+    background-image:repeating-linear-gradient(115deg,rgba(255,255,255,.045) 0 2px,transparent 2px 16px);
+    pointer-events:none;
+  }
+  .hero-inner{position:relative;z-index:2;display:grid;grid-template-columns:1.05fr .95fr;gap:3rem;align-items:center;padding:4.2rem 0 4.6rem;}
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:.55rem;font-size:.82rem;letter-spacing:.16em;
+    color:var(--gold);border:1px solid rgba(228,179,99,.45);border-radius:999px;padding:.32rem .9rem;margin-bottom:1.15rem;
+  }
+  .hero h1{font-size:clamp(2.1rem,4.4vw,3.35rem);margin-bottom:.7rem;letter-spacing:.02em;}
+  .hero h1 em{font-style:normal;color:var(--gold);}
+  .hero .lead{font-size:1.05rem;color:#D6D4EC;max-width:36em;margin-bottom:1.6rem;}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:.85rem;margin-bottom:1.8rem;}
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:.5rem;
+    padding:.8rem 1.6rem;border-radius:999px;font-weight:700;font-size:.96rem;cursor:pointer;
+    border:1px solid transparent;transition:transform .2s,box-shadow .2s,background .2s,color .2s;
+  }
+  .btn-primary{background:var(--gold);color:var(--ink);box-shadow:0 10px 26px rgba(228,179,99,.34);}
+  .btn-primary:hover{transform:translateY(-2px);box-shadow:0 16px 34px rgba(228,179,99,.45);}
+  .btn-ghost{border-color:rgba(242,241,251,.5);color:#F2F1FB;background:rgba(255,255,255,.06);}
+  .btn-ghost:hover{background:rgba(255,255,255,.16);transform:translateY(-2px);}
+  .hero-stats{display:flex;flex-wrap:wrap;gap:1.8rem;}
+  .hero-stats div{min-width:96px;}
+  .hero-stats b{display:block;font-size:1.7rem;color:var(--gold);line-height:1.1;}
+  .hero-stats span{font-size:.82rem;color:#B9B7D6;}
+  .hero-art{
+    position:relative;border-radius:24px;overflow:hidden;border:1px solid rgba(255,255,255,.16);
+    box-shadow:var(--shadow-lg);
+  }
+  .hero-art img{aspect-ratio:4/3;object-fit:cover;width:100%;}
+  .hero-art .badge{
+    position:absolute;left:1rem;bottom:1rem;right:1rem;display:flex;justify-content:space-between;
+    align-items:center;gap:.8rem;background:rgba(20,19,42,.72);backdrop-filter:blur(6px);
+    border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:.6rem .9rem;font-size:.82rem;color:#D9D7EF;
+  }
+  .hero-art .badge b{color:var(--gold);}
+
+  /* ---------- 通用 section ---------- */
+  section{padding:4rem 0;}
+  .sec-head{max-width:720px;margin-bottom:2.2rem;}
+  .sec-tag{
+    display:inline-block;font-size:.78rem;letter-spacing:.18em;color:var(--coral);
+    font-weight:700;margin-bottom:.5rem;
+  }
+  .sec-head h2{font-size:clamp(1.55rem,2.8vw,2.15rem);margin-bottom:.5rem;}
+  .sec-head p{color:var(--muted);margin:0;}
+  .alt{background:linear-gradient(180deg,var(--paper-2),#EFEDF9);}
+
+  /* ---------- 筛选 + 搜索 ---------- */
+  .toolbar{display:flex;flex-wrap:wrap;gap:.9rem;align-items:center;justify-content:space-between;margin-bottom:1.8rem;}
+  .chips{display:flex;flex-wrap:wrap;gap:.5rem;}
+  .chip{
+    border:1px solid var(--line);background:var(--white);color:var(--ink-2);
+    padding:.42rem 1rem;border-radius:999px;font-size:.86rem;cursor:pointer;transition:.2s;
+  }
+  .chip:hover{border-color:var(--gold-deep);color:var(--ink);}
+  .chip.on{background:var(--ink);color:var(--gold);border-color:var(--ink);font-weight:700;}
+  .search{display:flex;align-items:center;gap:.5rem;background:var(--white);border:1px solid var(--line);border-radius:999px;padding:.35rem .35rem .35rem .95rem;}
+  .search input{border:none;outline:none;font:inherit;font-size:.9rem;width:11.5rem;background:transparent;color:var(--ink);}
+  .search button{background:var(--ink);color:var(--gold);border:none;border-radius:999px;padding:.42rem .9rem;font-size:.84rem;cursor:pointer;font-weight:700;}
+  .search-note{font-size:.84rem;color:var(--muted);margin-left:.4rem;}
+
+  /* ---------- 影片卡片 ---------- */
+  .grid{display:grid;gap:1.5rem;}
+  .grid-3{grid-template-columns:repeat(3,1fr);}
+  .grid-2{grid-template-columns:repeat(2,1fr);}
+  .card{
+    background:var(--white);border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+    display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s,border-color .25s;
+  }
+  .card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:var(--gold);}
+  .card-media{position:relative;overflow:hidden;background:var(--ink-2);}
+  .card-media img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .5s;}
+  .card:hover .card-media img{transform:scale(1.06);}
+  .tag-float{
+    position:absolute;top:.75rem;left:.75rem;background:rgba(20,19,42,.82);color:var(--gold);
+    font-size:.74rem;padding:.2rem .6rem;border-radius:999px;letter-spacing:.04em;
+  }
+  .card-body{padding:1.1rem 1.15rem 1.2rem;display:flex;flex-direction:column;flex:1;}
+  .card-body h3{font-size:1.08rem;margin-bottom:.35rem;}
+  .card-body p{font-size:.9rem;color:var(--muted);margin-bottom:.9rem;flex:1;}
+  .card-meta{display:flex;align-items:center;gap:.6rem;font-size:.8rem;color:var(--muted);margin-bottom:.85rem;flex-wrap:wrap;}
+  .card-meta .dot{width:4px;height:4px;border-radius:50%;background:var(--gold-deep);}
+  .card-actions{display:flex;align-items:center;gap:.55rem;}
+  .icon-btn{
+    border:1px solid var(--line);background:var(--white);border-radius:999px;
+    padding:.34rem .8rem;font-size:.82rem;cursor:pointer;color:var(--ink-2);
+    display:inline-flex;align-items:center;gap:.35rem;transition:.2s;
+  }
+  .icon-btn:hover{border-color:var(--ink);color:var(--ink);}
+  .icon-btn.liked{background:var(--coral);border-color:var(--coral);color:#fff;}
+  .icon-btn.saved{background:var(--teal);border-color:var(--teal);color:#fff;}
+  .price{margin-left:auto;font-weight:800;color:var(--ink);font-size:.95rem;}
+  .empty{grid-column:1/-1;text-align:center;color:var(--muted);padding:2.4rem 1rem;border:1px dashed var(--line);border-radius:var(--radius);}
+
+  /* ---------- 特色（空间） ---------- */
+  .feature{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:center;}
+  .feature.reverse .feature-art{order:2;}
+  .feature-art{border-radius:22px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);}
+  .feature-art img{aspect-ratio:5/4;object-fit:cover;width:100%;}
+  .feature ul{display:grid;gap:.7rem;margin-top:1rem;}
+  .feature li{display:flex;gap:.7rem;align-items:flex-start;font-size:.95rem;color:var(--ink-2);}
+  .feature li::before{
+    content:"◆";color:var(--gold-deep);font-size:.78rem;line-height:1.9;flex:none;
+  }
+  .kpi-row{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:2.6rem;}
+  .kpi{background:var(--white);border:1px solid var(--line);border-radius:14px;padding:1.15rem 1rem;text-align:center;}
+  .kpi b{display:block;font-size:1.55rem;color:var(--ink);}
+  .kpi span{font-size:.82rem;color:var(--muted);}
+
+  /* ---------- 套餐 ---------- */
+  .plans{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;}
+  .plan{
+    background:var(--white);border:1px solid var(--line);border-radius:18px;padding:1.7rem 1.5rem;
+    display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s;
+  }
+  .plan:hover{transform:translateY(-6px);box-shadow:var(--shadow);}
+  .plan.featured{background:linear-gradient(165deg,#262550,#1C1B3A);color:#E7E5F6;border-color:var(--ink);}
+  .plan.featured h3,.plan.featured .plan-price{color:var(--gold);}
+  .plan.featured li{color:#C8C6E2;}
+  .plan-tag{font-size:.76rem;letter-spacing:.14em;color:var(--coral);font-weight:700;margin-bottom:.4rem;}
+  .plan h3{font-size:1.2rem;margin-bottom:.5rem;}
+  .plan-price{font-size:2rem;font-weight:800;line-height:1;margin-bottom:.2rem;}
+  .plan-price small{font-size:.8rem;font-weight:500;color:var(--muted);}
+  .plan.featured .plan-price small{color:#A9A7C8;}
+  .plan ul{display:grid;gap:.55rem;margin:1.1rem 0 1.5rem;font-size:.9rem;}
+  .plan li{display:flex;gap:.5rem;}
+  .plan li::before{content:"✓";color:var(--teal);font-weight:800;}
+  .plan.featured li::before{color:var(--gold);}
+  .plan .btn{width:100%;margin-top:auto;}
+
+  /* ---------- 流程 / 时间线 ---------- */
+  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;}
+  .step{background:var(--white);border:1px solid var(--line);border-radius:16px;padding:1.4rem 1.2rem;position:relative;overflow:hidden;}
+  .step::before{
+    content:attr(data-step);position:absolute;right:.7rem;top:.4rem;font-size:2.6rem;font-weight:900;
+    color:rgba(228,179,99,.22);line-height:1;
+  }
+  .step h3{font-size:1rem;margin-bottom:.4rem;}
+  .step p{font-size:.88rem;color:var(--muted);margin:0;}
+
+  /* ---------- 口碑 ---------- */
+  .quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;}
+  .quote{background:var(--white);border:1px solid var(--line);border-radius:16px;padding:1.5rem;}
+  .quote p{font-size:.94rem;color:var(--ink-2);}
+  .quote footer{display:flex;align-items:center;gap:.7rem;font-size:.84rem;color:var(--muted);}
+  .avatar{width:2.3rem;height:2.3rem;border-radius:50%;object-fit:cover;background:var(--paper-2);}
+  .stars{color:var(--gold-deep);letter-spacing:.1em;font-size:.85rem;}
+
+  /* ---------- FAQ ---------- */
+  .faq{display:grid;gap:.7rem;max-width:880px;}
+  .faq-item{background:var(--white);border:1px solid var(--line);border-radius:14px;overflow:hidden;}
+  .faq-q{
+    width:100%;text-align:left;background:none;border:none;font:inherit;font-weight:700;
+    padding:1.05rem 1.2rem;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;
+    align-items:center;color:var(--ink);
+  }
+  .faq-q:hover{color:var(--gold-deep);}
+  .faq-q .plus{transition:transform .25s;color:var(--gold-deep);font-size:1.2rem;line-height:1;}
+  .faq-item.open .faq-q .plus{transform:rotate(45deg);}
+  .faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem;}
+  .faq-item.open .faq-a{max-height:340px;padding-bottom:1.05rem;}
+  .faq-a p{font-size:.92rem;color:var(--muted);margin:0;}
+
+  /* ---------- 订阅 / CTA ---------- */
+  .cta-band{
+    background:linear-gradient(135deg,#1C1B3A,#33305F 60%,#3E8E9A);
+    color:#EFEDFB;border-radius:22px;padding:2.8rem 2.2rem;
+    display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center;
+  }
+  .cta-band h2{font-size:clamp(1.5rem,2.6vw,2rem);color:#fff;margin-bottom:.5rem;}
+  .cta-band p{color:#C9C7E4;margin:0;}
+  .subscribe{display:flex;gap:.6rem;flex-wrap:wrap;}
+  .subscribe input{
+    flex:1 1 12rem;min-width:0;border:none;border-radius:999px;padding:.8rem 1.2rem;font:inherit;font-size:.92rem;
+    outline:none;border:1px solid rgba(255,255,255,.25);background:rgba(255,255,255,.1);color:#fff;
+  }
+  .subscribe input::placeholder{color:#B7B5D4;}
+  .subscribe input:focus{border-color:var(--gold);background:rgba(255,255,255,.18);}
+  .form-msg{font-size:.84rem;color:var(--gold);margin-top:.7rem;min-height:1.2em;}
+
+  /* ---------- Footer ---------- */
+  footer.site{background:var(--ink);color:#B6B4D2;padding:3.2rem 0 1.4rem;margin-top:3rem;}
+  .foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:2rem;}
+  footer.site h4{color:#EFEDFB;font-size:.95rem;margin-bottom:.9rem;letter-spacing:.06em;}
+  footer.site a{font-size:.88rem;display:inline-block;padding:.18rem 0;transition:color .2s;}
+  footer.site a:hover{color:var(--gold);}
+  .foot-brand p{font-size:.88rem;max-width:32em;}
+  .foot-bottom{border-top:1px solid rgba(255,255,255,.1);margin-top:2.2rem;padding-top:1.1rem;display:flex;flex-wrap:wrap;gap:.6rem 1.4rem;justify-content:space-between;font-size:.8rem;color:#8E8CB0;}
+
+  /* ---------- 浮动控件 ---------- */
+  .backtop{
+    position:fixed;right:1.1rem;bottom:1.4rem;width:2.9rem;height:2.9rem;border-radius:50%;
+    background:var(--ink);color:var(--gold);border:1px solid var(--ink-3);cursor:pointer;
+    display:grid;place-items:center;font-size:1.05rem;box-shadow:var(--shadow);
+    opacity:0;visibility:hidden;transform:translateY(10px);transition:.3s;z-index:70;
+  }
+  .backtop.show{opacity:1;visibility:visible;transform:translateY(0);}
+  .toast{
+    position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+    background:rgba(28,27,58,.95);color:#F2F1FB;padding:.7rem 1.3rem;border-radius:999px;
+    font-size:.88rem;border:1px solid rgba(228,179,99,.5);box-shadow:var(--shadow-lg);
+    opacity:0;visibility:hidden;transition:.3s;z-index:90;max-width:88vw;text-align:center;
+  }
+  .toast.show{opacity:1;visibility:visible;transform:translate(-50%,0);}
+
+  :focus-visible{outline:2px solid var(--gold-deep);outline-offset:2px;border-radius:6px;}
+
+  /* ---------- 响应式 ---------- */
+  @media (max-width:1024px){
+    .hero-inner{grid-template-columns:1fr;gap:2.2rem;padding:3.4rem 0 3.8rem;}
+    .grid-3{grid-template-columns:repeat(2,1fr);}
+    .plans{grid-template-columns:1fr;}
+    .steps{grid-template-columns:repeat(2,1fr);}
+    .quotes{grid-template-columns:1fr 1fr;}
+    .foot-grid{grid-template-columns:1fr 1fr;}
+    .cta-band{grid-template-columns:1fr;padding:2.2rem 1.6rem;}
+    .kpi-row{grid-template-columns:repeat(2,1fr);}
+  }
+  @media (max-width:768px){
+    .burger{display:block;}
+    .nav-links{
+      position:absolute;left:0;right:0;top:100%;flex-direction:column;align-items:stretch;gap:.2rem;
+      background:var(--paper);border-bottom:1px solid var(--line);padding:.8rem 5vw 1.1rem;
+      max-height:0;overflow:hidden;transition:max-height .32s ease,padding .32s ease;padding-top:0;padding-bottom:0;
+    }
+    .nav-links.open{max-height:520px;padding-top:.8rem;padding-bottom:1.1rem;}
+    .nav-links a{padding:.62rem .8rem;}
+    .nav-links .nav-cta{margin:.4rem 0 0;justify-content:center;}
+    .navbar{position:relative;}
+    .feature{grid-template-columns:1fr;gap:1.8rem;}
+    .feature.reverse .feature-art{order:0;}
+    .grid-3,.grid-2{grid-template-columns:1fr;}
+    .quotes{grid-template-columns:1fr;}
+    .steps{grid-template-columns:1fr;}
+    .foot-grid{grid-template-columns:1fr;}
+    section{padding:2.8rem 0;}
+    .toolbar{flex-direction:column;align-items:stretch;}
+    .search{justify-content:space-between;}
+    .search input{width:100%;}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{animation:none!important;transition:none!important;scroll-behavior:auto!important;}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span><strong>芊芊影院</strong> · 全城 6 家主题影咖同步开放预约，每日 10:00 更新点播片库</span>
+    <span>客服热线 400-860-0296 · 影咖预约 10:00–次日 02:00</span>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap navbar">
+    <a class="logo" href="#top" aria-label="芊芊影院 首页">
+      <span class="mark" aria-hidden="true">QQ</span>
+      <span>芊芊影院</span>
+    </a>
+
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="navLinks">
+      <span></span><span></span><span></span>
+    </button>
+
+    <nav class="nav-links" id="navLinks" aria-label="主导航">
+      <a href="#library" class="active">点播片库</a>
+      <a href="#space">主题包间</a>
+      <a href="#plans">会员套餐</a>
+      <a href="#flow">预约流程</a>
+      <a href="#voices">观影口碑</a>
+      <a href="#faq">常见问题</a>
+      <a href="#visit" class="nav-cta">立即预约</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ===== Hero ===== -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <div class="hero-copy">
+        <span class="eyebrow">PRIVATE CINEMA · 点播观影</span>
+        <h1 id="heroTitle">芊芊影院：把整间<em>私人影咖</em>交给你和同行的人</h1>
+        <p class="lead">
+          芊芊影院是一家以点播片库与主题包间为核心的私人影咖连锁空间。我们不排片、不清场、不催促，
+          你选择片单、选择时间、选择房间风格，剩下的交给芊芊影院。从新片首映到冷门佳作，从情侣双人到十人同学会，
+          每一次走进芊芊影院，都像回到自己的放映室。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#plans">查看会员套餐</a>
+          <a class="btn btn-ghost" href="#library">浏览点播片库</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>6</b><span>城市主题门店</span></div>
+          <div><b>3,200+</b><span>在线点播片源</span></div>
+          <div><b>98%</b><span>到店好评率</span></div>
+          <div><b>24h</b><span>自助预约通道</span></div>
+        </div>
+      </div>
+
+      <div class="hero-art">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1000&q=70"
+             alt="芊芊影院私人影咖内景：暖色灯光下的双人观影沙发与巨幕投影">
+        <div class="badge">
+          <span>今晚热映 · <b>《长夜灯塔》</b></span>
+          <span>剩余 12 间</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 点播片库 ===== -->
+  <section id="library" aria-labelledby="libTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">ON DEMAND LIBRARY</span>
+        <h2 id="libTitle">芊芊影院点播片库：按心情挑片，而不是按排期等片</h2>
+        <p>芊芊影院每周三更新片单，同步院线新片、经典修复、华语佳作与纪录片专区。收藏与点赞会记在你的账号下，下次到店直接续看。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="chips" id="chips" role="group" aria-label="按类型筛选片源">
+          <button class="chip on" data-cat="all">全部片单</button>
+          <button class="chip" data-cat="new">院线新片</button>
+          <button class="chip" data-cat="classic">经典修复</button>
+          <button class="chip" data-cat="doc">纪录片</button>
+          <button class="chip" data-cat="cn">华语佳作</button>
+        </div>
+        <div class="search">
+          <label class="sr-only" for="searchInput">在芊芊影院点播片库中搜索</label>
+          <input id="searchInput" type="search" placeholder="输入片名或关键词" autocomplete="off">
+          <button type="button" id="searchBtn">筛选</button>
+        </div>
+      </div>
+      <p class="search-note" id="filterNote" aria-live="polite">当前显示全部 <b>6</b> 部在架片源。</p>
+
+      <div class="grid grid-3" id="cards" style="margin-top:1rem;">
+
+        <article class="card" data-cat="new" data-title="长夜灯塔 悬疑">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=700&q=70"
+                 alt="芊芊影院点播新片《长夜灯塔》宣传图：夜色中的灯塔与海面">
+            <span class="tag-float">院线新片</span>
+          </div>
+          <div class="card-body">
+            <h3>长夜灯塔</h3>
+            <div class="card-meta"><span>悬疑</span><span class="dot"></span><span>128 分钟</span><span class="dot"></span><span>双人包间首选</span></div>
+            <p>一座孤岛、一盏不熄的灯，与一位不肯离开的守塔人。芊芊影院 4K 修复加杜比音轨，海浪声场贴耳而来。</p>
+            <div class="card-actions">
+              <button class="icon-btn like" type="button" aria-label="点赞长夜灯塔"><span class="heart">♥</span><span class="num">286</span></button>
+              <button class="icon-btn save" type="button" aria-label="收藏长夜灯塔">☆ 收藏</button>
+              <span class="price">¥68 起</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="cn" data-title="海边来信 文艺">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=700&q=70"
+                 alt="芊芊影院华语佳作《海边来信》画面：杂志与胶片质感的海边场景">
+            <span class="tag-float">华语佳作</span>
+          </div>
+          <div class="card-body">
+            <h3>海边来信</h3>
+            <div class="card-meta"><span>文艺</span><span class="dot"></span><span>112 分钟</span><span class="dot"></span><span>4K 修复</span></div>
+            <p>一封寄错地址的信，把两代人的夏天连在一起。芊芊影院把这部片的胶片颗粒保留下来，适合安静地看完再聊一会儿。</p>
+            <div class="card-actions">
+              <button class="icon-btn like" type="button" aria-label="点赞海边来信"><span class="heart">♥</span><span class="num">174</span></button>
+              <button class="icon-btn save" type="button" aria-label="收藏海边来信">☆ 收藏</button>
+              <span class="price">¥58 起</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="classic" data-title="城市回响 经典">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=700&q=70"
+                 alt="芊芊影院经典修复片单《城市回响》：放映机光束与老影院座椅">
+            <span class="tag-float">经典修复</span>
+          </div>
+          <div class="card-body">
+            <h3>城市回响</h3>
+            <div class="card-meta"><span>剧情</span><span class="dot"></span><span>134 分钟</span><span class="dot"></span><span>老片重映</span></div>
+            <p>三十年前的老城影像，被重新调色、修复并配上新混音。在芊芊影院看修复经典，是很多老观众固定的周末仪式。</p>
+            <div class="card-actions">
+              <button class="icon-btn like" type="button" aria-label="点赞城市回响"><span class="heart">♥</span><span class="num">322</span></button>
+              <button class="icon-btn save" type="button" aria-label="收藏城市回响">☆ 收藏</button>
+              <span class="price">¥48 起</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="doc" data-title="山有回声 纪录片">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1518676590629-3dcbd9c5a5c9?auto=format&fit=crop&w=700&q=70"
+                 alt="芊芊影院纪录片专场《山有回声》：山峦与云雾的自然摄影">
+            <span class="tag-float">纪录片</span>
+          </div>
+          <div class="card-body">
+            <h3>山有回声</h3>
+            <div class="card-meta"><span>纪录片</span><span class="dot"></span><span>96 分钟</span><span class="dot"></span><span>亲子可看</span></div>
+            <p>跟随三位山间守林人的一年四季。芊芊影院在片后附送了 8 分钟拍摄手记，看完正片别急着走。</p>
+            <div class="card-actions">
+              <button class="icon-btn like" type="button" aria-label="点赞山有回声"><span class="heart">♥</span><span class="num">139</span></button>
+              <button class="icon-btn save" type="button" aria-label="收藏山有回声">☆ 收藏</button>
+              <span class="price">¥52 起</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="new" data-title="末班列车 动作">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1512070679279-8988d32161be?auto=format&fit=crop&w=700&q=70"
+                 alt="芊芊影院院线新片《末班列车》：夜间车站与列车灯的取景">
+            <span class="tag-float">院线新片</span>
+          </div>
+          <div class="card-body">
+            <h3>末班列车</h3>
+            <div class="card-meta"><span>动作</span><span class="dot"></span><span>119 分钟</span><span class="dot"></span><span>杜比音轨</span></div>
+            <p>十二节车厢、一条不存在的支线。芊芊影院配备的环绕声系统，让每一次关门声都落在背后。</p>
+            <div class="card-actions">
+              <button class="icon-btn like" type="button" aria-label="点赞末班列车"><span class="heart">♥</span><span class="num">241</span></button>
+              <button class="icon-btn save" type="button" aria-label="收藏末班列车">☆ 收藏</button>
+              <span class="price">¥68 起</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="cn" data-title="城南旧巷 家庭">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1594909122845-11baa439b7bf?auto=format&fit=crop&w=700&q=70"
+                 alt="芊芊影院华语佳作《城南旧巷》：巷口灯笼与暖光街景">
+            <span class="tag-float">华语佳作</span>
+          </div>
+          <div class="card-body">
+            <h3>城南旧巷</h3>
+            <div class="card-meta"><span>家庭</span><span class="dot"></span><span>105 分钟</span><span class="dot"></span><span>多人包间</span></div>
+            <p>三代人围着一间老铺子过年。芊芊影院的可移动座椅让六人同行也能坐得开，热茶随时续。</p>
+            <div class="card-actions">
+              <button class="icon-btn like" type="button" aria-label="点赞城南旧巷"><span class="heart">♥</span><span class="num">208</span></button>
+              <button class="icon-btn save" type="button" aria-label="收藏城南旧巷">☆ 收藏</button>
+              <span class="price">¥56 起</span>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 主题包间 ===== -->
+  <section id="space" class="alt" aria-labelledby="spaceTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">THEMED ROOMS</span>
+        <h2 id="spaceTitle">芊芊影院空间：包间不是座位，是一间可以关上门的小影厅</h2>
+        <p>每一间芊芊影院包间都按人数与场景重新设计，投影、音响、灯光、沙发独立配置。门一关，外面和里面就是两个世界。</p>
+      </div>
+
+      <div class="feature">
+        <div class="feature-copy">
+          <h3>双人私享间：把距离调到刚刚好</h3>
+          <p>
+            双人私享间是芊芊影院最受欢迎的房型。沙发可以调节角度，小桌板伸出来刚好放两杯饮料与一盒小食。
+            投影距离经过测算，坐下之后不用仰头，画面中心与视线齐平。灯光有三档预设：开场、观影、片尾。
+            我们不做强制消费，也没有中途推门推销，芊芊影院相信一场电影需要完整的安静。
+          </p>
+          <ul>
+            <li>120 英寸抗光幕或激光投影，2K / 4K 可选</li>
+            <li>独立空调与静音新风，房间无异味不留上一场的痕迹</li>
+            <li>饮品区自助，热茶、气泡水、手冲挂耳免费续</li>
+            <li>片头 5 分钟可换片，选错片不用硬撑</li>
+          </ul>
+        </div>
+        <div class="feature-art">
+          <img src="https://images.unsplash.com/photo-1595769816263-9b910be24d5f?auto=format&fit=crop&w=900&q=70"
+               alt="芊芊影院双人私享包间：可调节沙发、小桌板与巨幕投影">
+        </div>
+      </div>
+
+      <div class="feature reverse" style="margin-top:3.4rem;">
+        <div class="feature-copy">
+          <h3>多人聚会间：六到十人也能各自坐得舒服</h3>
+          <p>
+            同学会、生日局、团队小团建，芊芊影院的多人间用阶梯式座位解决遮挡问题，后排抬高 18 厘米，
+            每个人都能看到完整画面。房间配无线话筒与独立音源，片前十分钟可以放歌、放祝福视频，
+            之后切回电影模式，声场自动对齐。芊芊影院也支持提前 24 小时定制片单，把你们想在那一晚看的片全部排好。
+          </p>
+          <ul>
+            <li>阶梯座位 6–10 座，含可折叠靠枕与放水杯位</li>
+            <li>无线投屏，手机、平板、笔记本三选一</li>
+            <li>聚会加时按 30 分钟计价，续场不换房</li>
+            <li>蜡烛、投影生日画面等布置可提前预约</li>
+          </ul>
+        </div>
+        <div class="feature-art">
+          <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format&fit=crop&w=900&q=70"
+               alt="芊芊影院多人聚会包间：阶梯式座位与环绕声场布置">
+        </div>
+      </div>
+
+      <div class="kpi-row">
+        <div class="kpi"><b>18–32㎡</b><span>单间面积区间</span></div>
+        <div class="kpi"><b>11dB</b><span>包间隔音实测降噪</span></div>
+        <div class="kpi"><b>3档</b><span>灯光场景预设</span></div>
+        <div class="kpi"><b>0元</b><span>片库观影附加费</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 会员套餐 ===== -->
+  <section id="plans" aria-labelledby="planTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">MEMBERSHIP</span>
+        <h2 id="planTitle">芊芊影院会员套餐：按次、按月、按季度，总有一档顺手</h2>
+        <p>芊芊影院把所有价格写在明面上，房费之外不再收片源费。会员在片库、包间与饮品区之间共享额度，跨店通用。</p>
+      </div>
+
+      <div class="plans">
+        <article class="plan">
+          <span class="plan-tag">SINGLE VISIT</span>
+          <h3>单次畅看卡</h3>
+          <div class="plan-price">¥48 <small>起 / 场</small></div>
+          <ul>
+            <li>任选包间，片库片源不额外收费</li>
+            <li>含 2 位免费饮品，自选热茶或气泡水</li>
+            <li>片长 3 小时内不加时费</li>
+            <li>当日 18:00 前可改期一次</li>
+          </ul>
+          <a class="btn btn-primary" href="#visit">预约单次</a>
+        </article>
+
+        <article class="plan featured">
+          <span class="plan-tag">MONTHLY · 最受欢迎</span>
+          <h3>月度观影会员</h3>
+          <div class="plan-price">¥299 <small>/ 月</small></div>
+          <ul>
+            <li>当月 4 场包间使用权，平均每场不到 75 元</li>
+            <li>新片与修复经典提前 48 小时预约</li>
+            <li>饮品区无限续杯，小食 8 折</li>
+            <li>跨门店通用，周末不加价</li>
+            <li>生日当月赠 90 分钟加时券</li>
+          </ul>
+          <a class="btn btn-primary" href="#visit">开通月度会员</a>
+        </article>
+
+        <article class="plan">
+          <span class="plan-tag">QUARTERLY</span>
+          <h3>季度家庭卡</h3>
+          <div class="plan-price">¥799 <small>/ 季</small></div>
+          <ul>
+            <li>季度内 14 场包间使用权，可转赠家人</li>
+            <li>优先锁定多人聚会间黄金时段</li>
+            <li>专属片单顾问，代排家庭观影清单</li>
+            <li>免费寄存个人观影设备与常用靠枕</li>
+            <li>季度末观影数据回顾，含看完片单</li>
+          </ul>
+          <a class="btn btn-ghost" href="#visit" style="border-color:var(--ink);color:var(--ink);background:var(--paper);">咨询季度卡</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 预约流程 ===== -->
+  <section id="flow" class="alt" aria-labelledby="flowTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">HOW IT WORKS</span>
+        <h2 id="flowTitle">在芊芊影院看一场电影，只需要四步</h2>
+        <p>从选片到进场，芊芊影院把流程压到最短。全部步骤可在手机上完成，到店只需报手机号后四位。</p>
+      </div>
+
+      <div class="steps">
+        <div class="step" data-step="01">
+          <h3>选房与时段</h3>
+          <p>在芊芊影院预约页选择门店、包间类型与开始时间。系统实时显示余房，避免到场扑空。</p>
+        </div>
+        <div class="step" data-step="02">
+          <h3>定片单</h3>
+          <p>从点播片库挑片，也可以到店后再选。多人局支持提前提交片单，芊芊影院会预先测试片源与字幕。</p>
+        </div>
+        <div class="step" data-step="03">
+          <h3>到店开房</h3>
+          <p>报手机号后四位，前台引导进房。开场前十分钟是设备调试期，可试画面、试音量、换片。</p>
+        </div>
+        <div class="step" data-step="04">
+          <h3>看完即走</h3>
+          <p>片尾结束房间自动延时 10 分钟，留给收拾与聊天。无需结账排队，酒水在小程序内自助下单。</p>
+        </div>
+      </div>
+
+      <div class="feature" style="margin-top:3rem;">
+        <div class="feature-art">
+          <img src="https://images.unsplash.com/photo-1574267432553-4b4628081c31?auto=format&fit=crop&w=900&q=70"
+               alt="芊芊影院前台自助登记与预约核销区实景">
+        </div>
+        <div class="feature-copy">
+          <h3>关于芊芊影院的一点坚持</h3>
+          <p>
+            芊芊影院从第一天起就定下三条规矩：不强制消费、不播放广告、不在片头插播推荐。
+            我们认为，走进私人影咖的人，是想把两个小时完整地交给一部电影。
+            所以在芊芊影院，片源加载完成之后，屏幕只会出现一件事——电影本身。
+          </p>
+          <p>
+            另外，芊芊影院所有影厅每周进行一次音响校准，每月更换一次幕布清洁。
+            这些工作不写在宣传册上，但会体现在画面对比度和声音层次上，你会感觉到的。
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 口碑 ===== -->
+  <section id="voices" aria-labelledby="voiceTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">GUEST STORIES</span>
+        <h2 id="voiceTitle">看过的人怎么说芊芊影院</h2>
+        <p>以下评价来自芊芊影院各门店的到店反馈与会员回访，我们保留了原文语气。</p>
+      </div>
+
+      <div class="quotes">
+        <article class="quote">
+          <div class="stars" aria-label="五星评价">★★★★★</div>
+          <p>“第一次带爸妈来芊芊影院，本来担心他们坐不住。结果选了《城南旧巷》，两位全程没说话，散场还问什么时候再来。” </p>
+          <footer>
+            <img class="avatar" src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=120&q=60" alt="芊芊影院会员林女士头像">
+            <span>林女士 · 季度家庭卡会员</span>
+          </footer>
+        </article>
+
+        <article class="quote">
+          <div class="stars" aria-label="五星评价">★★★★★</div>
+          <p>“我们六个人同学会，芊芊影院的多人间阶梯座位真的解决了后排看不见的问题，投影亮度也够，白天场没发灰。”</p>
+          <footer>
+            <img class="avatar" src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=120&q=60" alt="芊芊影院顾客周先生头像">
+            <span>周先生 · 多人聚会间常客</span>
+          </footer>
+        </article>
+
+        <article class="quote">
+          <div class="stars" aria-label="四星评价">★★★★☆</div>
+          <p>“修复经典专区是惊喜，画质干净但不锐利过头，颗粒还在。唯一想吐槽的是热门时段太难约，得提前两天。”</p>
+          <footer>
+            <img class="avatar" src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=120&q=60" alt="芊芊影院会员陈小姐头像">
+            <span>陈小姐 · 月度观影会员</span>
+          </footer>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FAQ ===== -->
+  <section id="faq" class="alt" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">FAQ</span>
+        <h2 id="faqTitle">关于芊芊影院的常见问题</h2>
+        <p>点开下面的问题查看解答。没有找到你要的答案，可以直接在小程序里联系门店店长。</p>
+      </div>
+
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">芊芊影院的包间可以自带食物吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以。芊芊影院允许自带零食与饮料，仅提醒不要携带气味浓烈的食物。饮品区提供免费热茶与气泡水，小食台按成本价供应爆米花、坚果与果干，会员可享 8 折。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">片库里没有想看的电影怎么办？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以在芊芊影院小程序提交片名申请，我们每周整理一次片源需求，符合版权授权范围的影片通常在两到三周内上架。老片与冷门片也可以直接打电话给门店，我们查询手头已有拷贝。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">会员卡能跨门店使用吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以。芊芊影院所有会员额度在六家门店之间通用，无需转卡。不同门店的房型价格略有差异，使用时按所在门店标准扣减场次，差价部分在结账时补足即可。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">可以加时吗？加时怎么算？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以加时。芊芊影院按 30 分钟为一个单位计价，单价为所在房型基础价的 25%。如果下一场已经被预订，店长会提前 20 分钟在房间屏幕右下角提示，方便你们安排结尾。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">未成年人可以进入芊芊影院吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>未成年人在监护人陪同下可以进入，我们只提供适合年龄的影片。18:00 之后单独到店的未成年人，芊芊影院按规定不予开房，请理解。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CTA / 订阅 ===== -->
+  <section id="visit" aria-labelledby="visitTitle">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2 id="visitTitle">留下邮箱，接收芊芊影院每周片单</h2>
+          <p>每周三上午推送当周上架片源、修复专场与限时房型优惠。随时退订，不转发不营销轰炸。</p>
+        </div>
+        <div>
+          <form class="subscribe" id="subForm" novalidate>
+            <label class="sr-only" for="subEmail">邮箱地址</label>
+            <input id="subEmail" type="email" placeholder="your@email.com" required>
+            <button class="btn btn-primary" type="submit">订阅片单</button>
+          </form>
+          <p class="form-msg" id="subMsg" aria-live="polite"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <h4>芊芊影院</h4>
+        <p>芊芊影院是一间以点播片库与主题包间为核心的私人影咖空间，提供观影预约、会员套餐与定制片单服务，让你按自己的时间看完想看的电影。</p>
+      </div>
+      <div>
+        <h4>逛一逛</h4>
+        <ul>
+          <li><a href="#library">点播片库</a></li>
+          <li><a href="#space">主题包间</a></li>
+          <li><a href="#plans">会员套餐</a></li>
+          <li><a href="#flow">预约流程</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>门店服务</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#voices">观影口碑</a></li>
+          <li><a href="#visit">订阅片单</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系我们</h4>
+        <ul>
+          <li><a href="tel:4008600296">400-860-0296</a></li>
+          <li><a href="#visit">商务合作请留言</a></li>
+          <li>营业 10:00 – 次日 02:00</li>
+          <li>六城主题门店同步预约</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 芊芊影院 · 保留所有权利</span>
+      <span>私人影咖 · 点播片库 · 会员观影</span>
+    </div>
+  </div>
+</footer>
+
+<button class="backtop" id="backtop" aria-label="返回页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "芊芊影院",
+  "url": "https://www.qianqiancinema.example/",
+  "description": "芊芊影院，专注私人影咖与点播观影空间，提供点播片库、主题包间、会员套餐与观影预约服务。",
+  "telephone": "+86-400-860-0296",
+  "openingHours": "Mo-Su 10:00-02:00",
+  "areaServed": "中国",
+  "sameAs": []
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "芊芊影院",
+  "url": "https://www.qianqiancinema.example/",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.qianqiancinema.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var burger = document.getElementById('burger');
+  var navLinks = document.getElementById('navLinks');
+  burger.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    burger.classList.toggle('open', open);
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('open');
+      burger.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 筛选 + 搜索 ---------- */
+  var chips = document.querySelectorAll('#chips .chip');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cards .card'));
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var filterNote = document.getElementById('filterNote');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var title = (card.getAttribute('data-title') || '').toLowerCase();
+      var text = (card.textContent || '').toLowerCase();
+      var catOk = (currentCat === 'all') || (cat === currentCat);
+      var kwOk = !kw || title.indexOf(kw) > -1 || text.indexOf(kw) > -1;
+      var ok = catOk && kwOk;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+
+    var empty = document.getElementById('emptyTip');
+    if(shown === 0){
+      if(!empty){
+        empty = document.createElement('div');
+        empty.className = 'empty';
+        empty.id = 'emptyTip';
+        empty.textContent = '没有找到匹配的片源，换个关键词试试，或直接联系门店查询拷贝。';
+        document.getElementById('cards').appendChild(empty);
+      }
+    } else if(empty){
+      empty.parentNode.removeChild(empty);
+    }
+
+    var label = currentCat === 'all' ? '全部' : ({
+      new:'院线新片', classic:'经典修复', doc:'纪录片', cn:'华语佳作'
+    })[currentCat];
+    filterNote.innerHTML = (kw ? '搜索「' + kw.replace(/</g,'&lt;') + '」' : '当前筛选：' + label) +
+      ' ，共 <b>' + shown + '</b> 部在架片源。';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('on'); });
+      chip.classList.add('on');
+      currentCat = chip.getAttribute('data-cat');
+      applyFilter();
+    });
+  });
+  searchBtn.addEventListener('click', function(){ applyFilter(); if(!searchInput.value.trim()) showToast('已恢复全部片源显示'); });
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){ if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); } });
+
+  /* ---------- 点赞 / 收藏 ---------- */
+  document.querySelectorAll('#cards .like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.num');
+      var n = parseInt(numEl.textContent, 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      numEl.textContent = liked ? (n + 1) : Math.max(0, n - 1);
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      if(liked) showToast('已点赞，芊芊影院会记录你的偏好');
+    });
+  });
+
+  document.querySelectorAll('#cards .save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      if(saved) showToast('已加入我的片单，到店可直接调取');
+    });
+  });
+
+  /* ---------- FAQ 折叠 ---------- */
+  document.querySelectorAll('#faqList .faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentNode;
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* ---------- 订阅表单 ---------- */
+  var subForm = document.getElementById('subForm');
+  var subEmail = document.getElementById('subEmail');
+  var subMsg = document.getElementById('subMsg');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = (subEmail.value || '').trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v);
+    if(!ok){
+      subMsg.textContent = '请填写有效的邮箱地址，例如 name@example.com。';
+      subMsg.style.color = '#FFB4AC';
+      subEmail.focus();
+      return;
+    }
+    subMsg.textContent = '订阅成功，芊芊影院每周三把片单发到 ' + v;
+    subMsg.style.color = '#E4B363';
+    subEmail.value = '';
+    showToast('订阅成功，下周片单见');
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var backtop = document.getElementById('backtop');
+  window.addEventListener('scroll', function(){
+    backtop.classList.toggle('show', window.scrollY > 520);
+  }, {passive:true});
+  backtop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* ---------- 导航高亮 ---------- */
+  var sections = ['library','space','plans','flow','voices','faq'];
+  var navAs = Array.prototype.slice.call(document.querySelectorAll('.nav-links a[href^="#"]'));
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navAs.forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === '#' + en.target.id);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px', threshold:0});
+    sections.forEach(function(id){
+      var el = document.getElementById(id);
+      if(el) io.observe(el);
+    });
+  }
+
+  /* ---------- 初始化筛选提示 ---------- */
+  applyFilter();
+})();
+</script>
+</body>
+  </html>
